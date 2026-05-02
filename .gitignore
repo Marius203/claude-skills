@@ -1,0 +1,38 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.venv/
+venv/
+env/
+.pytest_cache/
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Local skill working files
+*.local
+output/
+out/
+tmp/
+.cache/
+
+# Generated assets (carousel pipeline)
+romanticized-carousel/output/
+romanticized-carousel/fonts/
+romanticized-carousel/*.png
+romanticized-carousel/*.jpg
